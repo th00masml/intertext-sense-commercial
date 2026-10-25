@@ -1,0 +1,17 @@
+{
+  "verdict": "BUILT",
+  "B2_auc": 0.03978988044922111,
+  "local_auc": 0.7753290665378577,
+  "comm_auc": 0.7502717063156623,
+  "comm_ci": [
+    0.6813011649347255,
+    0.8142566775666565
+  ],
+  "probe": {
+    "n": 91,
+    "author_match": 0.0,
+    "phrase_token_recall": 0.0,
+    "phrase_char_recall": 0.0,
+    "chance_author": 0.25
+  }
+}

@@ -1,0 +1,14 @@
+comm: 182 pairs, 0 cached, 182 to do
+  [25/182] 108s
+  [50/182] 228s
+  [75/182] 358s
+  [100/182] 521s
+  [125/182] 642s
+  [150/182] 771s
+  [175/182] 888s
+M_comm_sonnet5: AUC=0.7503 [0.6813,0.8143] n=182 unparsed=0
+probe n=91
+  attribution author-match = 0.000 (chance 0.25)
+  phrase recall (shared token) = 0.000
+  phrase recall (char sim>=0.5) = 0.000
+ALL_DONE

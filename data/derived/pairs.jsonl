@@ -1,0 +1,182 @@
+{"pid": 0, "query": "prima canimus", "cand": "gentisne canam", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0953}
+{"pid": 1, "query": "prima canimus", "cand": "magnanimus cratera", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3266}
+{"pid": 2, "query": "prima sequi", "cand": "primus init", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.25}
+{"pid": 3, "query": "prima sequi", "cand": "ausa sequi", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.5345}
+{"pid": 4, "query": "elatis cornibus", "cand": "dura cornua", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2041}
+{"pid": 5, "query": "elatis cornibus", "cand": "cornibus aurum", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.5222}
+{"pid": 6, "query": "elatis cornibus", "cand": "fluuius regnator", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 7, "query": "elatis cornibus", "cand": "alatis plantis", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2739}
+{"pid": 8, "query": "tenebras torsissem", "cand": "torquet hiemem", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0778}
+{"pid": 9, "query": "tenebras torsissem", "cand": "tuta tenebam", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2582}
+{"pid": 10, "query": "uersam idumen", "cand": "tyrias uerteret", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0913}
+{"pid": 11, "query": "uersam idumen", "cand": "iliaco tumidum", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.286}
+{"pid": 12, "query": "undique nemus", "cand": "dies nemora", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.1118}
+{"pid": 13, "query": "undique nemus", "cand": "arcanumque nefas", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2631}
+{"pid": 14, "query": "longo ponto", "cand": "longa nautas", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.2357}
+{"pid": 15, "query": "longo ponto", "cand": "pontusque polusque", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.2041}
+{"pid": 16, "query": "longo ponto", "cand": "longum aequor", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.2236}
+{"pid": 17, "query": "longo ponto", "cand": "pontusque polusque", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.2041}
+{"pid": 18, "query": "picturae honores", "cand": "pictas puppes", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1754}
+{"pid": 19, "query": "picturae honores", "cand": "sine honore", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.4903}
+{"pid": 20, "query": "nec achillem", "cand": "ne quicquam", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.0}
+{"pid": 21, "query": "nec achillem", "cand": "omne caelum", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2357}
+{"pid": 22, "query": "araeque deorum", "cand": "inmanem aram", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.1005}
+{"pid": 23, "query": "araeque deorum", "cand": "uentorumque domos", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.3223}
+{"pid": 24, "query": "optimus hasta", "cand": "optumus armis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2}
+{"pid": 25, "query": "optimus hasta", "cand": "spargens hastilia", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2535}
+{"pid": 26, "query": "ardenti quercu", "cand": "flagrantem torrem", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.0}
+{"pid": 27, "query": "ardenti quercu", "cand": "ardente ueneno", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.3636}
+{"pid": 28, "query": "phasidis oras", "cand": "cephisias ora", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2}
+{"pid": 29, "query": "phasidis oras", "cand": "rumpe moras", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2236}
+{"pid": 30, "query": "phasidis oras", "cand": "oris italiam", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 31, "query": "phasidis oras", "cand": "manus ora", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2582}
+{"pid": 32, "query": "illum ego", "cand": "quos egosed", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1543}
+{"pid": 33, "query": "illum ego", "cand": "fundere lumen", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2582}
+{"pid": 34, "query": "salientia uiscera", "cand": "saliat extis", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.1782}
+{"pid": 35, "query": "salientia uiscera", "cand": "thessalis gauisa", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.2965}
+{"pid": 36, "query": "aera pinnis", "cand": "aere pennae", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.125}
+{"pid": 37, "query": "aera pinnis", "cand": "signifera puppe", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2041}
+{"pid": 38, "query": "ausa sequi", "cand": "sponte sequor", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.239}
+{"pid": 39, "query": "ausa sequi", "cand": "laetus equis", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.378}
+{"pid": 40, "query": "cursus rumpere", "cand": "rumpunt aditus", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1818}
+{"pid": 41, "query": "cursus rumpere", "cand": "rumpe moras", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3198}
+{"pid": 42, "query": "preme lumina", "cand": "oculos morti", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.0}
+{"pid": 43, "query": "preme lumina", "cand": "premit metus", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2222}
+{"pid": 44, "query": "preme lumina", "cand": "pressiue oculos", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0962}
+{"pid": 45, "query": "preme lumina", "cand": "leto lumina", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.4714}
+{"pid": 46, "query": "cratera minantem", "cand": "saxumque minatur", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1538}
+{"pid": 47, "query": "cratera minantem", "cand": "mensaeque crateresque", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2691}
+{"pid": 48, "query": "pholum compescuit", "cand": "Pholus dissuaserat", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.207}
+{"pid": 49, "query": "pholum compescuit", "cand": "compendia montis", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2224}
+{"pid": 50, "query": "ratem tollere", "cand": "classis tollitur", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.1754}
+{"pid": 51, "query": "ratem tollere", "cand": "temerato litore", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2739}
+{"pid": 52, "query": "ducere suetus", "cand": "situs iungere", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2}
+{"pid": 53, "query": "ducere suetus", "cand": "duce te", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3162}
+{"pid": 54, "query": "det oro", "cand": "canas oro", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2041}
+{"pid": 55, "query": "det oro", "cand": "detorquet undas", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.433}
+{"pid": 56, "query": "ardentem uellere", "cand": "ardebat murice", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1672}
+{"pid": 57, "query": "ardentem uellere", "cand": "uelleribus niueis", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2965}
+{"pid": 58, "query": "laeuum pelagus", "cand": "laeuas laeuam", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2279}
+{"pid": 59, "query": "laeuum pelagus", "cand": "omne aeuum", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3419}
+{"pid": 60, "query": "alitibus turpe", "cand": "mala ales", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0}
+{"pid": 61, "query": "alitibus turpe", "cand": "salientibus extis", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3223}
+{"pid": 62, "query": "frangit aequor", "cand": "fregit rhenum", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.0953}
+{"pid": 63, "query": "frangit aequor", "cand": "in aequor", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.4924}
+{"pid": 64, "query": "fluctibus obuius", "cand": "obuia uentorum", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1672}
+{"pid": 65, "query": "fluctibus obuius", "cand": "fluctibus mediis", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.5385}
+{"pid": 66, "query": "dulcem hymetton", "cand": "dulcis moriens", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1741}
+{"pid": 67, "query": "dulcem hymetton", "cand": "dulce caput", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3062}
+{"pid": 68, "query": "consedit olympo", "cand": "portuque sedetis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0801}
+{"pid": 69, "query": "consedit olympo", "cand": "dedit tritonia", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2611}
+{"pid": 70, "query": "linquit in", "cand": "ubi liqueris", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 71, "query": "linquit in", "cand": "diuitis uber", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.252}
+{"pid": 72, "query": "adnue animum", "cand": "adnuis arcem", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2222}
+{"pid": 73, "query": "adnue animum", "cand": "animum firmat", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.4216}
+{"pid": 74, "query": "inmissus crines", "cand": "nudos umeris", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.0}
+{"pid": 75, "query": "inmissus crines", "cand": "harundine crines", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.3333}
+{"pid": 76, "query": "clausis antris", "cand": "uasto antro", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2132}
+{"pid": 77, "query": "clausis antris", "cand": "cyclopis antro", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3636}
+{"pid": 78, "query": "insurgit nerea", "cand": "nereus circumsonat", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.1557}
+{"pid": 79, "query": "insurgit nerea", "cand": "summo gurgite", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.286}
+{"pid": 80, "query": "styga tacitam", "cand": "loca nocte", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 81, "query": "styga tacitam", "cand": "data copia", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.239}
+{"pid": 82, "query": "fessum aeuo", "cand": "fessos annis", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2357}
+{"pid": 83, "query": "fessum aeuo", "cand": "curuum aequor", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2236}
+{"pid": 84, "query": "compressus pectore", "cand": "gremioque pressit", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.207}
+{"pid": 85, "query": "compressus pectore", "cand": "ficto ore", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.2108}
+{"pid": 86, "query": "urget equum", "cand": "calcaribus urgent", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.189}
+{"pid": 87, "query": "urget equum", "cand": "teque o", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3536}
+{"pid": 88, "query": "immensusque aer", "cand": "inmensi caeli", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.1826}
+{"pid": 89, "query": "immensusque aer", "cand": "fessusque annis", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.4167}
+{"pid": 90, "query": "numen maris", "cand": "numina ponti", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.1179}
+{"pid": 91, "query": "numen maris", "cand": "maris ira", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.433}
+{"pid": 92, "query": "numen maris", "cand": "numina ponto", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1179}
+{"pid": 93, "query": "numen maris", "cand": "superesse maris", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3062}
+{"pid": 94, "query": "rumpere questus", "cand": "rumpit uocem", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1925}
+{"pid": 95, "query": "rumpere questus", "cand": "rumpe moras", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3062}
+{"pid": 96, "query": "mihi uideres", "cand": "mihi referat", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2222}
+{"pid": 97, "query": "mihi uideres", "cand": "ei mihi", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3333}
+{"pid": 98, "query": "generos uocat", "cand": "socerisque uocatis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2449}
+{"pid": 99, "query": "generos uocat", "cand": "conciliumque uocat", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2449}
+{"pid": 100, "query": "tum genitor", "cand": "tum pater", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1443}
+{"pid": 101, "query": "tum genitor", "cand": "genitor imago", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.559}
+{"pid": 102, "query": "tum genitor", "cand": "tum pater", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1443}
+{"pid": 103, "query": "tum genitor", "cand": "genitor imago", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.559}
+{"pid": 104, "query": "nomen capessere", "cand": "meritum nomina", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.087}
+{"pid": 105, "query": "nomen capessere", "cand": "nostris serenis", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.25}
+{"pid": 106, "query": "menti fixa", "cand": "fixum cordi", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.1336}
+{"pid": 107, "query": "menti fixa", "cand": "manet fixa", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.2857}
+{"pid": 108, "query": "strata ceres", "cand": "sternit agros", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 109, "query": "strata ceres", "cand": "data copia", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.252}
+{"pid": 110, "query": "strata ceres", "cand": "sternuntur segetes", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.0}
+{"pid": 111, "query": "strata ceres", "cand": "clauserat carcere", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2673}
+{"pid": 112, "query": "nimbi domos", "cand": "nimborum in", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.25}
+{"pid": 113, "query": "nimbi domos", "cand": "animos tollit", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2236}
+{"pid": 114, "query": "oenetria perderet", "cand": "oenotri coluere", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2315}
+{"pid": 115, "query": "oenetria perderet", "cand": "tyrias uerteret", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2315}
+{"pid": 116, "query": "siculos fines", "cand": "finis italos", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2108}
+{"pid": 117, "query": "siculos fines", "cand": "oculos referunt", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2739}
+{"pid": 118, "query": "siculos fines", "cand": "italosue finis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1907}
+{"pid": 119, "query": "siculos fines", "cand": "oculos referunt", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2739}
+{"pid": 120, "query": "imis harenis", "cand": "sedibus imis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2222}
+{"pid": 121, "query": "imis harenis", "cand": "datis habenis", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.4216}
+{"pid": 122, "query": "da mergere", "cand": "da sternere", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1336}
+{"pid": 123, "query": "da mergere", "cand": "consurgere in", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3586}
+{"pid": 124, "query": "contorto turbine", "cand": "conuerso cardine", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.1538}
+{"pid": 125, "query": "contorto turbine", "cand": "conto subigit", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2631}
+{"pid": 126, "query": "freta curua", "cand": "curuum aequor", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2236}
+{"pid": 127, "query": "freta curua", "cand": "fretaque indignantia", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.2572}
+{"pid": 128, "query": "iussos quaerere", "cand": "ad iussam", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2462}
+{"pid": 129, "query": "iussos quaerere", "cand": "fessos annis", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.201}
+{"pid": 130, "query": "iussos quaerere", "cand": "petit iussi", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.2132}
+{"pid": 131, "query": "iussos quaerere", "cand": "fessos annis", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.201}
+{"pid": 132, "query": "aerii perseos", "cand": "aeriam irim", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2236}
+{"pid": 133, "query": "aerii perseos", "cand": "per inane", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2582}
+{"pid": 134, "query": "tu o", "cand": "teque o", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0}
+{"pid": 135, "query": "tu o", "cand": "lituos proelia", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3015}
+{"pid": 136, "query": "tu o", "cand": "tuque o", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0}
+{"pid": 137, "query": "tu o", "cand": "lituos proelia", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3015}
+{"pid": 138, "query": "tu o", "cand": "uos o", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 139, "query": "tu o", "cand": "rumpit uocem", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3333}
+{"pid": 140, "query": "ore premit", "cand": "presserat ore", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.239}
+{"pid": 141, "query": "ore premit", "cand": "ualuere preces", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.3419}
+{"pid": 142, "query": "tua uulnera", "cand": "sua praemia", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 143, "query": "tua uulnera", "cand": "volneraque gerens", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2835}
+{"pid": 144, "query": "ioui stygiis", "cand": "profundo ioui", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.2108}
+{"pid": 145, "query": "ioui stygiis", "cand": "igne iouis", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.378}
+{"pid": 146, "query": "tartareo ioui", "cand": "inferno tonanti", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0}
+{"pid": 147, "query": "tartareo ioui", "cand": "igne iouis", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.252}
+{"pid": 148, "query": "tartareo ioui", "cand": "nigrique iouis", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.201}
+{"pid": 149, "query": "tartareo ioui", "cand": "igne iouis", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.252}
+{"pid": 150, "query": "exanimes atauos", "cand": "exsanguis umbras", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 151, "query": "exanimes atauos", "cand": "animo fixum", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2041}
+{"pid": 152, "query": "exanimes atauos", "cand": "uulgusque exsangue", "author": "Statius", "work": "Thebaid", "label": 1, "surf_cos": 0.0}
+{"pid": 153, "query": "exanimes atauos", "cand": "summe sator", "author": "Statius", "work": "Thebaid", "label": 0, "surf_cos": 0.3062}
+{"pid": 154, "query": "mitte metus", "cand": "timorem mittite", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2041}
+{"pid": 155, "query": "mitte metus", "cand": "spemque metumque", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3198}
+{"pid": 156, "query": "uolat mari", "cand": "aequore uolant", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2279}
+{"pid": 157, "query": "uolat mari", "cand": "elatis naribus", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2279}
+{"pid": 158, "query": "uolat mari", "cand": "pelagoque uolamus", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.202}
+{"pid": 159, "query": "uolat mari", "cand": "elatis naribus", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2279}
+{"pid": 160, "query": "irarum ignes", "cand": "iraeque calore", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.1005}
+{"pid": 161, "query": "irarum ignes", "cand": "curarum mearum", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.3333}
+{"pid": 162, "query": "secretis aruis", "cand": "laeta arua", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.114}
+{"pid": 163, "query": "secretis aruis", "cand": "adnuis arcem", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3015}
+{"pid": 164, "query": "uiridem senectae", "cand": "uiridique iuuenta", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2224}
+{"pid": 165, "query": "uiridem senectae", "cand": "nectare cellas", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2509}
+{"pid": 166, "query": "pias palmas", "cand": "pio poenas", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 167, "query": "pias palmas", "cand": "alma uiris", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2673}
+{"pid": 168, "query": "tumidum nimbo", "cand": "nimbis hiemalibus", "author": "Ovid", "work": "Metamorphoses", "label": 1, "surf_cos": 0.169}
+{"pid": 169, "query": "tumidum nimbo", "cand": "nimbos uentis", "author": "Ovid", "work": "Metamorphoses", "label": 0, "surf_cos": 0.3}
+{"pid": 170, "query": "tumidum nimbo", "cand": "nocte tumentem", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0953}
+{"pid": 171, "query": "tumidum nimbo", "cand": "nimborum in", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.4472}
+{"pid": 172, "query": "tumidum nimbo", "cand": "ore tumens", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.1195}
+{"pid": 173, "query": "tumidum nimbo", "cand": "diues idume", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2236}
+{"pid": 174, "query": "auratis cornibus", "cand": "uelatum auro", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0925}
+{"pid": 175, "query": "auratis cornibus", "cand": "elatis naribus", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3345}
+{"pid": 176, "query": "colla niueique", "cand": "uelleribus niueis", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.2417}
+{"pid": 177, "query": "colla niueique", "cand": "uiridique iuuenta", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.2417}
+{"pid": 178, "query": "moliri puppem", "cand": "et phrygiae", "author": "Vergil", "work": "Aeneid", "label": 1, "surf_cos": 0.0}
+{"pid": 179, "query": "moliri puppem", "cand": "pictas puppes", "author": "Vergil", "work": "Aeneid", "label": 0, "surf_cos": 0.3}
+{"pid": 180, "query": "temptare austros", "cand": "tentatum aequor", "author": "Lucan", "work": "Bellum Civile", "label": 1, "surf_cos": 0.0}
+{"pid": 181, "query": "temptare austros", "cand": "maris claustra", "author": "Lucan", "work": "Bellum Civile", "label": 0, "surf_cos": 0.2509}
