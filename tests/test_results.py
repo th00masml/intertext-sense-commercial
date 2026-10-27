@@ -24,7 +24,10 @@ def test_pair_set_shape():
     assert len(ps) == 182 and sum(p["label"] for p in ps) == 91
     pos = [p["surf_cos"] for p in ps if p["label"] == 1]
     neg = [p["surf_cos"] for p in ps if p["label"] == 0]
-    assert max(pos) < 0.25 and min(neg) >= 0.20
+    # surf_cos is stored rounded to 4 dp (one positive rounds up to 0.2500); the cut
+    # in prepare_adv.py is applied to the unrounded cosine.
+    assert all(char_ngram_cosine(p["query"], p["cand"], 3) < 0.25 for p in ps if p["label"] == 1)
+    assert all(char_ngram_cosine(p["query"], p["cand"], 3) >= 0.20 for p in ps if p["label"] == 0)
     assert round(sum(pos) / len(pos), 3) == 0.136 and round(sum(neg) / len(neg), 3) == 0.309
 
 
