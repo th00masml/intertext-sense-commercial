@@ -125,12 +125,32 @@ def paired_delta_ci(labels, scores_a, scores_b, n_boot=2000, seed=0):
 import subprocess
 
 
-def generate_cli(prompt, system=None, model="claude-sonnet-5", timeout=90):
-    """Call the authenticated Claude CLI in print mode. Non-deterministic
-    (no temperature control); we run once and cache the raw output."""
-    cmd = ["claude", "-p", "--model", model, "--allowedTools", ""]
+def generate_cli_meta(prompt, system=None, model="claude-sonnet-5", timeout=120):
+    """Call the authenticated Claude CLI in print mode. Returns (text, model_id, error).
+    Non-deterministic (no temperature control); run once and cache the raw output.
+
+    The prompt goes on stdin. The 2026-08-09 code passed it as a positional argument
+    after `--allowedTools ""`; that option is variadic, so when nothing stood between
+    it and the prompt (the probe calls, which have no system prompt) the CLI read the
+    prompt as a tool name, found no input, and returned nothing. That is how the probe
+    produced 91 empty outputs (RESULTS.md, Corrections). The scoring calls had
+    `--append-system-prompt` in between and were unaffected."""
+    cmd = ["claude", "-p", "--model", model, "--allowedTools", "",
+           "--output-format", "json"]
     if system:
         cmd += ["--append-system-prompt", system]
-    cmd += [prompt]
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
-    return (r.stdout or "").strip()
+    try:
+        r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:
+        return "", None, f"timeout after {timeout}s"
+    try:
+        d = json.loads(r.stdout or "")
+    except ValueError:
+        return (r.stdout or "").strip(), None, (r.stderr or "").strip()[:200] or "no json output"
+    used = d.get("modelUsage") or {}
+    return (d.get("result") or "").strip(), (next(iter(used)) if used else None), \
+        ((r.stderr or "").strip()[:200] if d.get("is_error") else "")
+
+
+def generate_cli(prompt, system=None, model="claude-sonnet-5", timeout=120):
+    return generate_cli_meta(prompt, system, model, timeout)[0]

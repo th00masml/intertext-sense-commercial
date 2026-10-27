@@ -47,10 +47,14 @@ def main():
         print(f"  paired dAUC(comm-local) = {obs:+.4f}  95% CI [{lo:+.4f},{hi:+.4f}]  P(<=0)={p_le0:.3f}")
     if B2:
         print(f"\nsurface baseline (adversarial) AUC = {B2['auc']:.4f}  (expected < 0.5)")
-    if probe:
+    if probe and probe.get("status", "ok") == "ok":
         print(f"\nmemorization probe: author-match={probe['author_match']:.3f} "
               f"(chance 0.25); phrase-recall token={probe['phrase_token_recall']:.3f} "
-              f"char={probe['phrase_char_recall']:.3f}")
+              f"char={probe['phrase_char_recall']:.3f}  (n={probe['n']}, "
+              f"model={probe.get('model')}, run={probe.get('run_date')})")
+    elif probe:
+        print(f"\nmemorization probe: {probe.get('status')} "
+              f"({probe.get('n_answered', 0)} of {probe.get('n')} replies non-empty); no rates")
 
     json.dump({"verdict": verdict, "B2_auc": B2["auc"] if B2 else None,
                "local_auc": LOC["auc"] if LOC else None,
