@@ -1,0 +1,609 @@
+{
+ "positives_common": 84,
+ "positives_run2": 91,
+ "positives_run2_not_in_run1": 7,
+ "pairs_each_side": 168,
+ "run1_random_same_author_negatives": {
+  "B2": 0.8395691609977324,
+  "qwen": 0.9374291383219955
+ },
+ "run2_surface_decoy_negatives": {
+  "B2": 0.041383219954648526,
+  "qwen": 0.7580782312925171,
+  "sonnet": 0.7439767573696145
+ },
+ "run1_strata_of_common_positives": {
+  "hard": 80,
+  "easy": 4
+ },
+ "matched": [
+  {
+   "query": "prima canimus",
+   "cand": "gentisne canam",
+   "author": "Statius",
+   "run1_negative": "educere noctem",
+   "run2_negative": "magnanimus cratera"
+  },
+  {
+   "query": "prima sequi",
+   "cand": "primus init",
+   "author": "Vergil",
+   "run1_negative": "ualidis remis",
+   "run2_negative": "ausa sequi"
+  },
+  {
+   "query": "elatis cornibus",
+   "cand": "dura cornua",
+   "author": "Ovid",
+   "run1_negative": "concurrere undis",
+   "run2_negative": "cornibus aurum"
+  },
+  {
+   "query": "elatis cornibus",
+   "cand": "fluuius regnator",
+   "author": "Vergil",
+   "run1_negative": "inuia lustra",
+   "run2_negative": "alatis plantis"
+  },
+  {
+   "query": "tenebras torsissem",
+   "cand": "torquet hiemem",
+   "author": "Vergil",
+   "run1_negative": "duce te",
+   "run2_negative": "tuta tenebam"
+  },
+  {
+   "query": "uersam idumen",
+   "cand": "tyrias uerteret",
+   "author": "Vergil",
+   "run1_negative": "fundunt uoces",
+   "run2_negative": "iliaco tumidum"
+  },
+  {
+   "query": "undique nemus",
+   "cand": "dies nemora",
+   "author": "Lucan",
+   "run1_negative": "Apidanos Enipeus",
+   "run2_negative": "arcanumque nefas"
+  },
+  {
+   "query": "longo ponto",
+   "cand": "longa nautas",
+   "author": "Statius",
+   "run1_negative": "fixum cordi",
+   "run2_negative": "pontusque polusque"
+  },
+  {
+   "query": "longo ponto",
+   "cand": "longum aequor",
+   "author": "Statius",
+   "run1_negative": "nouat proserpina",
+   "run2_negative": "pontusque polusque"
+  },
+  {
+   "query": "picturae honores",
+   "cand": "pictas puppes",
+   "author": "Vergil",
+   "run1_negative": "praesaga mali",
+   "run2_negative": "sine honore"
+  },
+  {
+   "query": "nec achillem",
+   "cand": "ne quicquam",
+   "author": "Ovid",
+   "run1_negative": "hippotades carcere",
+   "run2_negative": "omne caelum"
+  },
+  {
+   "query": "araeque deorum",
+   "cand": "inmanem aram",
+   "author": "Ovid",
+   "run1_negative": "fila sonantia",
+   "run2_negative": "uentorumque domos"
+  },
+  {
+   "query": "optimus hasta",
+   "cand": "optumus armis",
+   "author": "Vergil",
+   "run1_negative": "oenotri coluere",
+   "run2_negative": "spargens hastilia"
+  },
+  {
+   "query": "ardenti quercu",
+   "cand": "flagrantem torrem",
+   "author": "Ovid",
+   "run1_negative": "frenataque draconum",
+   "run2_negative": "ardente ueneno"
+  },
+  {
+   "query": "phasidis oras",
+   "cand": "cephisias ora",
+   "author": "Ovid",
+   "run1_negative": "rupta terra",
+   "run2_negative": "rumpe moras"
+  },
+  {
+   "query": "phasidis oras",
+   "cand": "oris italiam",
+   "author": "Vergil",
+   "run1_negative": "oculis aequis",
+   "run2_negative": "manus ora"
+  },
+  {
+   "query": "illum ego",
+   "cand": "quos egosed",
+   "author": "Vergil",
+   "run1_negative": "tandem equus",
+   "run2_negative": "fundere lumen"
+  },
+  {
+   "query": "salientia uiscera",
+   "cand": "saliat extis",
+   "author": "Statius",
+   "run1_negative": "lumina pallam",
+   "run2_negative": "thessalis gauisa"
+  },
+  {
+   "query": "aera pinnis",
+   "cand": "aere pennae",
+   "author": "Lucan",
+   "run1_negative": "aeris atri",
+   "run2_negative": "signifera puppe"
+  },
+  {
+   "query": "ausa sequi",
+   "cand": "sponte sequor",
+   "author": "Vergil",
+   "run1_negative": "furentem caede",
+   "run2_negative": "laetus equis"
+  },
+  {
+   "query": "cursus rumpere",
+   "cand": "rumpunt aditus",
+   "author": "Vergil",
+   "run1_negative": "sacerdotes casti",
+   "run2_negative": "rumpe moras"
+  },
+  {
+   "query": "preme lumina",
+   "cand": "oculos morti",
+   "author": "Lucan",
+   "run1_negative": "iusque canimus",
+   "run2_negative": "premit metus"
+  },
+  {
+   "query": "preme lumina",
+   "cand": "pressiue oculos",
+   "author": "Vergil",
+   "run1_negative": "ita fatur",
+   "run2_negative": "leto lumina"
+  },
+  {
+   "query": "cratera minantem",
+   "cand": "saxumque minatur",
+   "author": "Vergil",
+   "run1_negative": "redimitus tempora",
+   "run2_negative": "mensaeque crateresque"
+  },
+  {
+   "query": "pholum compescuit",
+   "cand": "Pholus dissuaserat",
+   "author": "Ovid",
+   "run1_negative": "nemorum umbras",
+   "run2_negative": "compendia montis"
+  },
+  {
+   "query": "ratem tollere",
+   "cand": "classis tollitur",
+   "author": "Lucan",
+   "run1_negative": "aeris atri",
+   "run2_negative": "temerato litore"
+  },
+  {
+   "query": "ducere suetus",
+   "cand": "situs iungere",
+   "author": "Vergil",
+   "run1_negative": "dulcis moriens",
+   "run2_negative": "duce te"
+  },
+  {
+   "query": "ardentem uellere",
+   "cand": "ardebat murice",
+   "author": "Vergil",
+   "run1_negative": "inuia lustra",
+   "run2_negative": "uelleribus niueis"
+  },
+  {
+   "query": "laeuum pelagus",
+   "cand": "laeuas laeuam",
+   "author": "Vergil",
+   "run1_negative": "nauticus clamor",
+   "run2_negative": "omne aeuum"
+  },
+  {
+   "query": "alitibus turpe",
+   "cand": "mala ales",
+   "author": "Statius",
+   "run1_negative": "tuque o",
+   "run2_negative": "salientibus extis"
+  },
+  {
+   "query": "frangit aequor",
+   "cand": "fregit rhenum",
+   "author": "Lucan",
+   "run1_negative": "turbo rapax",
+   "run2_negative": "in aequor"
+  },
+  {
+   "query": "fluctibus obuius",
+   "cand": "obuia uentorum",
+   "author": "Vergil",
+   "run1_negative": "adnuis arcem",
+   "run2_negative": "fluctibus mediis"
+  },
+  {
+   "query": "dulcem hymetton",
+   "cand": "dulcis moriens",
+   "author": "Vergil",
+   "run1_negative": "neptunia proles",
+   "run2_negative": "dulce caput"
+  },
+  {
+   "query": "consedit olympo",
+   "cand": "portuque sedetis",
+   "author": "Vergil",
+   "run1_negative": "nobile pallanteum",
+   "run2_negative": "dedit tritonia"
+  },
+  {
+   "query": "linquit in",
+   "cand": "ubi liqueris",
+   "author": "Vergil",
+   "run1_negative": "caeruleis uittis",
+   "run2_negative": "diuitis uber"
+  },
+  {
+   "query": "adnue animum",
+   "cand": "adnuis arcem",
+   "author": "Vergil",
+   "run1_negative": "porticibus longis",
+   "run2_negative": "animum firmat"
+  },
+  {
+   "query": "inmissus crines",
+   "cand": "nudos umeris",
+   "author": "Ovid",
+   "run1_negative": "ad iussam",
+   "run2_negative": "harundine crines"
+  },
+  {
+   "query": "clausis antris",
+   "cand": "uasto antro",
+   "author": "Vergil",
+   "run1_negative": "flore iuuentas",
+   "run2_negative": "cyclopis antro"
+  },
+  {
+   "query": "insurgit nerea",
+   "cand": "nereus circumsonat",
+   "author": "Ovid",
+   "run1_negative": "tenues animae",
+   "run2_negative": "summo gurgite"
+  },
+  {
+   "query": "styga tacitam",
+   "cand": "loca nocte",
+   "author": "Vergil",
+   "run1_negative": "latuere doli",
+   "run2_negative": "data copia"
+  },
+  {
+   "query": "fessum aeuo",
+   "cand": "fessos annis",
+   "author": "Ovid",
+   "run1_negative": "nimbos uentis",
+   "run2_negative": "curuum aequor"
+  },
+  {
+   "query": "compressus pectore",
+   "cand": "gremioque pressit",
+   "author": "Statius",
+   "run1_negative": "ludoque modus",
+   "run2_negative": "ficto ore"
+  },
+  {
+   "query": "urget equum",
+   "cand": "calcaribus urgent",
+   "author": "Statius",
+   "run1_negative": "ramis insontis",
+   "run2_negative": "teque o"
+  },
+  {
+   "query": "immensusque aer",
+   "cand": "inmensi caeli",
+   "author": "Ovid",
+   "run1_negative": "per lustra",
+   "run2_negative": "fessusque annis"
+  },
+  {
+   "query": "numen maris",
+   "cand": "numina ponti",
+   "author": "Ovid",
+   "run1_negative": "pleionesque nepos",
+   "run2_negative": "maris ira"
+  },
+  {
+   "query": "numen maris",
+   "cand": "numina ponto",
+   "author": "Vergil",
+   "run1_negative": "circum claustra",
+   "run2_negative": "superesse maris"
+  },
+  {
+   "query": "rumpere questus",
+   "cand": "rumpit uocem",
+   "author": "Vergil",
+   "run1_negative": "nostrum adnuerit",
+   "run2_negative": "rumpe moras"
+  },
+  {
+   "query": "mihi uideres",
+   "cand": "mihi referat",
+   "author": "Vergil",
+   "run1_negative": "ei mihi",
+   "run2_negative": "ei mihi"
+  },
+  {
+   "query": "generos uocat",
+   "cand": "socerisque uocatis",
+   "author": "Vergil",
+   "run1_negative": "fatis ingressus",
+   "run2_negative": "conciliumque uocat"
+  },
+  {
+   "query": "tum genitor",
+   "cand": "tum pater",
+   "author": "Vergil",
+   "run1_negative": "omnipotens genitor",
+   "run2_negative": "genitor imago"
+  },
+  {
+   "query": "tum genitor",
+   "cand": "tum pater",
+   "author": "Vergil",
+   "run1_negative": "omnipotens genitor",
+   "run2_negative": "genitor imago"
+  },
+  {
+   "query": "nomen capessere",
+   "cand": "meritum nomina",
+   "author": "Lucan",
+   "run1_negative": "pagasaea ratis",
+   "run2_negative": "nostris serenis"
+  },
+  {
+   "query": "menti fixa",
+   "cand": "fixum cordi",
+   "author": "Statius",
+   "run1_negative": "ioue tortus",
+   "run2_negative": "manet fixa"
+  },
+  {
+   "query": "strata ceres",
+   "cand": "sternit agros",
+   "author": "Vergil",
+   "run1_negative": "uelatus harundine",
+   "run2_negative": "data copia"
+  },
+  {
+   "query": "strata ceres",
+   "cand": "sternuntur segetes",
+   "author": "Ovid",
+   "run1_negative": "cephisias ora",
+   "run2_negative": "clauserat carcere"
+  },
+  {
+   "query": "nimbi domos",
+   "cand": "nimborum in",
+   "author": "Vergil",
+   "run1_negative": "aurea fluctu",
+   "run2_negative": "animos tollit"
+  },
+  {
+   "query": "oenetria perderet",
+   "cand": "oenotri coluere",
+   "author": "Vergil",
+   "run1_negative": "ualuisse preces",
+   "run2_negative": "tyrias uerteret"
+  },
+  {
+   "query": "siculos fines",
+   "cand": "finis italos",
+   "author": "Vergil",
+   "run1_negative": "tulit partu",
+   "run2_negative": "oculos referunt"
+  },
+  {
+   "query": "siculos fines",
+   "cand": "italosue finis",
+   "author": "Vergil",
+   "run1_negative": "sanguis hebet",
+   "run2_negative": "oculos referunt"
+  },
+  {
+   "query": "contorto turbine",
+   "cand": "conuerso cardine",
+   "author": "Vergil",
+   "run1_negative": "animamque rapit",
+   "run2_negative": "conto subigit"
+  },
+  {
+   "query": "freta curua",
+   "cand": "curuum aequor",
+   "author": "Ovid",
+   "run1_negative": "tirynthius exuit",
+   "run2_negative": "fretaque indignantia"
+  },
+  {
+   "query": "iussos quaerere",
+   "cand": "ad iussam",
+   "author": "Ovid",
+   "run1_negative": "hastae tegmina",
+   "run2_negative": "fessos annis"
+  },
+  {
+   "query": "iussos quaerere",
+   "cand": "petit iussi",
+   "author": "Ovid",
+   "run1_negative": "flagrantem torrem",
+   "run2_negative": "fessos annis"
+  },
+  {
+   "query": "aerii perseos",
+   "cand": "aeriam irim",
+   "author": "Vergil",
+   "run1_negative": "terrifici uates",
+   "run2_negative": "per inane"
+  },
+  {
+   "query": "tu o",
+   "cand": "uos o",
+   "author": "Vergil",
+   "run1_negative": "o si",
+   "run2_negative": "rumpit uocem"
+  },
+  {
+   "query": "tua uulnera",
+   "cand": "sua praemia",
+   "author": "Vergil",
+   "run1_negative": "umeris arcum",
+   "run2_negative": "volneraque gerens"
+  },
+  {
+   "query": "tartareo ioui",
+   "cand": "inferno tonanti",
+   "author": "Statius",
+   "run1_negative": "plenum phoebo",
+   "run2_negative": "igne iouis"
+  },
+  {
+   "query": "tartareo ioui",
+   "cand": "nigrique iouis",
+   "author": "Statius",
+   "run1_negative": "diuom prodigium",
+   "run2_negative": "igne iouis"
+  },
+  {
+   "query": "exanimes atauos",
+   "cand": "exsanguis umbras",
+   "author": "Vergil",
+   "run1_negative": "dubiis rebus",
+   "run2_negative": "animo fixum"
+  },
+  {
+   "query": "exanimes atauos",
+   "cand": "uulgusque exsangue",
+   "author": "Statius",
+   "run1_negative": "iphitus naubolus",
+   "run2_negative": "summe sator"
+  },
+  {
+   "query": "mitte metus",
+   "cand": "timorem mittite",
+   "author": "Vergil",
+   "run1_negative": "genitor imago",
+   "run2_negative": "spemque metumque"
+  },
+  {
+   "query": "uolat mari",
+   "cand": "aequore uolant",
+   "author": "Vergil",
+   "run1_negative": "meminisse iuuabit",
+   "run2_negative": "elatis naribus"
+  },
+  {
+   "query": "uolat mari",
+   "cand": "pelagoque uolamus",
+   "author": "Vergil",
+   "run1_negative": "regere populos",
+   "run2_negative": "elatis naribus"
+  },
+  {
+   "query": "irarum ignes",
+   "cand": "iraeque calore",
+   "author": "Lucan",
+   "run1_negative": "uirtus uirorum",
+   "run2_negative": "curarum mearum"
+  },
+  {
+   "query": "secretis aruis",
+   "cand": "laeta arua",
+   "author": "Vergil",
+   "run1_negative": "attollitque animos",
+   "run2_negative": "adnuis arcem"
+  },
+  {
+   "query": "uiridem senectae",
+   "cand": "uiridique iuuenta",
+   "author": "Vergil",
+   "run1_negative": "oenotri coluere",
+   "run2_negative": "nectare cellas"
+  },
+  {
+   "query": "pias palmas",
+   "cand": "pio poenas",
+   "author": "Vergil",
+   "run1_negative": "suetus ferre",
+   "run2_negative": "alma uiris"
+  },
+  {
+   "query": "tumidum nimbo",
+   "cand": "nimbis hiemalibus",
+   "author": "Ovid",
+   "run1_negative": "nemus haemoniae",
+   "run2_negative": "nimbos uentis"
+  },
+  {
+   "query": "tumidum nimbo",
+   "cand": "nocte tumentem",
+   "author": "Vergil",
+   "run1_negative": "ardebat murice",
+   "run2_negative": "nimborum in"
+  },
+  {
+   "query": "tumidum nimbo",
+   "cand": "ore tumens",
+   "author": "Lucan",
+   "run1_negative": "pontus ostriferam",
+   "run2_negative": "diues idume"
+  },
+  {
+   "query": "auratis cornibus",
+   "cand": "uelatum auro",
+   "author": "Vergil",
+   "run1_negative": "insomnia manes",
+   "run2_negative": "elatis naribus"
+  },
+  {
+   "query": "colla niueique",
+   "cand": "uelleribus niueis",
+   "author": "Vergil",
+   "run1_negative": "sic fatus",
+   "run2_negative": "uiridique iuuenta"
+  },
+  {
+   "query": "moliri puppem",
+   "cand": "et phrygiae",
+   "author": "Vergil",
+   "run1_negative": "tritonia pallas",
+   "run2_negative": "pictas puppes"
+  },
+  {
+   "query": "temptare austros",
+   "cand": "tentatum aequor",
+   "author": "Lucan",
+   "run1_negative": "iraeque calore",
+   "run2_negative": "maris claustra"
+  }
+ ]
+}
