@@ -70,3 +70,20 @@ def test_before_after_reproduces_when_run1_is_checked_out_alongside():
     a = json.load(open(out)); os.remove(out)
     b = json.load(open(os.path.join(ROOT, "outputs/before_after.json")))
     assert a == b
+
+
+def test_probe_summary_is_consistent_with_its_records():
+    summary = json.load(open(os.path.join(ROOT, "outputs/probe_summary.json")))
+    rows = [json.loads(l) for l in open(os.path.join(ROOT, "outputs/probe_results.jsonl"))]
+    assert summary["n"] == len(rows) == 75 == len({r["query"] for r in rows})
+    answered = sum(bool(r["author_out"].strip()) and bool(r["phrase_out"].strip()) for r in rows)
+    assert summary["n_answered"] == answered == 75 and summary["status"] == "ok"
+    assert summary["author_match"] == pytest.approx(sum(r["author_hit"] for r in rows) / 75)
+    assert sum(r["author_hit"] for r in rows) == 41
+    assert sum(r["pred_author"] == "Vergil" for r in rows) == 72
+    assert sum(r["gold_author"] == "Vergil" for r in rows) == 42  # the always-Vergil baseline
+    assert sum(r["phrase_tok_hit"] for r in rows) == 12
+    assert sum(r["phrase_char_sim"] >= 0.5 for r in rows) == 2
+    assert {r["model"] for r in rows} == {"claude-sonnet-5"} and {r["run_date"] for r in rows} == {"2026-10-27"}
+    old = [json.loads(l) for l in open(os.path.join(ROOT, "outputs/probe_results_2026-08-09_empty.jsonl"))]
+    assert len(old) == 91 and all(r["phrase_out"] == "" and r["pred_author"] is None for r in old)

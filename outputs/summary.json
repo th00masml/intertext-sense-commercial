@@ -7,5 +7,19 @@
     0.6813011649347255,
     0.8142566775666565
   ],
-  "probe": null
+  "probe": {
+    "n": 75,
+    "n_answered": 75,
+    "chance_author": 0.25,
+    "model": [
+      "claude-sonnet-5"
+    ],
+    "run_date": [
+      "2026-10-27"
+    ],
+    "status": "ok",
+    "author_match": 0.5466666666666666,
+    "phrase_token_recall": 0.16,
+    "phrase_char_recall": 0.02666666666666667
+  }
 }

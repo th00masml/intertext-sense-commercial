@@ -15,11 +15,13 @@ commercial frontier model (`claude-sonnet-5`) via the authenticated CLI
 With the surface baseline inverted (it scores the decoys above the real
 allusions, AUC 0.04), both models recover the sense-only allusion at
 ~0.75–0.78 AUC. The commercial model is **not** better than the local 14B
-here. Memorization is **not established**: the 2026-08-09 probe produced
-91 empty replies (the CLI never received the prompt, see RESULTS.md), so
-the "zero memorization" this README used to claim had no run behind it.
-A rerun through the fixed call is in progress and its result replaces
-this paragraph.
+here. The "zero memorization" this README used to claim had no run behind
+it: the 2026-08-09 probe produced 91 empty replies (the CLI never received
+the prompt). The 2026-10-27 rerun gives phrase recall 0.160 (12 of 75
+replies share a word with the attested parallel, 2 reproduce it), above
+the 0.15 line PROBLEM.md set for flagging contamination, so the 0.75
+carries that flag; the attribution probe's 0.547 is a Vergil prior
+(always-Vergil scores 0.560). See RESULTS.md, "Memorization".
 
 - Problem, source (Nettleship 1875, PD), preregistration: `PROBLEM.md`
 - Licenses (source PD; benchmark CC0): `DATA-LICENSES.md`
