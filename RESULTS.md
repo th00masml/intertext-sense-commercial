@@ -7,7 +7,8 @@ key). All numbers recompute from cached outputs in `outputs/`.
 ## Verdict: BUILT
 
 When the surface baseline is turned *against* the model, an LLM still
-recovers sense-only Latin allusions. And it is not memorization.
+recovers sense-only Latin allusions. Whether that is memorization is
+untested as of this revision (see "Memorization" below).
 
 ## The numbers
 
@@ -49,29 +50,61 @@ No significant difference; if anything the local 14B is marginally ahead.
 For judging sense similarity of short Latin phrases, the modest local
 model is enough — paying for the frontier model bought nothing here.
 
-## Memorization: zero
+## Memorization: not tested by the 2026-08-09 run
 
-Commercial model, 91 held-out VF phrases, no candidate shown:
+The probe file from 2026-08-09 (`outputs/probe_results_2026-08-09_empty.jsonl`)
+holds 91 records whose two replies are all empty strings and whose
+`pred_author` is null. The probe did not run: `common.generate_cli` passed
+the prompt as a positional argument after `--allowedTools ""`, which is a
+variadic option, and with no other option in between the CLI read the
+prompt as a tool name, received no input, and returned nothing. The
+scoring calls put `--append-system-prompt` in between and were unaffected
+(182 of 182 replies parsed). The three zeros this section used to report
+(author-match 0.000, phrase recall 0.000 and 0.000) were 0 hits out of 0
+answers, not evidence of anything, and "zero memorization" is withdrawn.
 
-- name the alluded-to author: **0.000** (chance 0.25)
-- reproduce the parallel phrase (shared token): **0.000**
-- reproduce the parallel phrase (char sim ≥ 0.5): **0.000**
+The call now sends the prompt on stdin (`generate_cli_meta`) and the probe
+counts a reply only if it is non-empty; with no answered item it reports
+no rate (`probe_summary.json`, field `status`). A rerun through the fixed
+call is in progress; its numbers will replace this paragraph.
 
-The model cannot recall the attributions or the parallels for this
-material. So the 0.75 is computed from the phrases in front of it, not
-retrieved from training. A clean zero is the strongest possible read.
+## Before/after: the same positives under both negative designs
+
+84 of the 91 positives here also occur in run 1's pair set
+(`src/before_after.py`, `outputs/before_after.json`; run 1's cached scores
+are read from `../intertext-detection`). The other 7 were dropped there
+for lack of a same-author, no-shared-word negative. Scored with each run's
+cached outputs:
+
+| negatives | B2 char-3gram | qwen2.5:14b | claude-sonnet-5 |
+|---|---|---|---|
+| run 1: random same-author, no shared word | 0.840 | 0.937 | not run |
+| run 2: surface decoy, highest char-3gram cosine (this repo) | 0.041 | 0.758 | 0.744 |
+
+Same 84 allusions, same local model. Replacing the random negative with a
+surface decoy moves the string baseline from 0.84 to 0.04 and the 14B
+model from 0.94 to 0.76. The 0.76 is what survives when the surface
+signal is turned against the model; the rest of run 1's 0.94 was the
+negatives.
+
+The order of events, since PROBLEM.md says the design was "fixed before
+running": run 1's numbers, including its post hoc root-disjoint split
+(0.93 vs 0.72 on 42 positives), were known before this run was designed,
+and the kill bar here (AUC >= 0.65, CI excluding 0.50) was chosen with
+them in hand. It was fixed before this run's model calls, not before any
+number on these positives existed.
 
 ## What this settles (relative to run 2)
 
-Run 2 (`../intertext-detection`) found that a char-3gram baseline detects
+Run 2 ([`intertext-detection`](https://github.com/th00masml/intertext-detection)) found that a char-3gram baseline detects
 attested intertexts at 0.96, and a 14B model beat it by only +0.019 —
 below the bar — because most "hard" allusions still share roots. Run 2's
 honest next step was: build the case the metric needs — root-disjoint
 allusions with surface-inverted negatives — and see if a model detects
 meaning. This run did exactly that. Answer: **yes.** On the sense-only
 slice, with the string signal inverted, the model recovers the allusion
-(0.75) where the string method is actively wrong (0.04), with zero
-memorization. The instrument is real; it just was not *needed* on run 2's
+(0.75) where the string method is actively wrong (0.04). Whether recall
+contributes is untested until the probe rerun lands. The instrument is real; it just was not *needed* on run 2's
 easier, root-sharing majority. A frontier model is not required — a local
 14B does as well.
 
